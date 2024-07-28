@@ -7,13 +7,13 @@
 <li><p><a href="https://github.com/emilia-t/online-map-editor/wiki/overall_structure">总体结构</a></p>
 <li><p>store</p>
 <ul>
-<li><p>index.js</p></li>
+<li><p><a href="https://github.com/emilia-t/online-map-editor/wiki/store.index.js">index.js</a></p></li>
 </ul>
 </li>
 <li><p>components</p>
 <ul>
-<li><p>LayerData.vue</p></li>
-<li><p>SeparateMap.vue</p></li>
+<li><p><a href="https://github.com/emilia-t/online-map-editor/wiki/LayerData.vue">LayerData.vue</a></p></li>
+<li><p><a href="https://github.com/emilia-t/online-map-editor/wiki/SeparateMap.vue">SeparateMap.vue</a></p></li>
 </ul>
 </li>
 </ul>
