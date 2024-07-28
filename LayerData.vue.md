@@ -1,8 +1,8 @@
-##synopsis 简介
+## synopsis 简介
 
 这是地图渲染地图元素的组件，其中包含了1个mixCanvas和众多svg图像组件，其渲染模式是canvas与svg混合渲染的，当元素处于未操作模式时元素会弹入mixCanvas中渲染，当元素被操作时会弹出mixCanvas交由svg渲染与编辑。
 
-##data 数据
+## data 数据
 
 |属性名称	|属性类型	|属性说明|
 |---|---|---|
@@ -15,7 +15,7 @@
 |svgAreaData	|Array	|存放区域元素数据|
 |svgCurveData	|Array	|存放曲线元素数据|
 
-##flow 工作流程
+## flow 工作流程
 
 1. getBrowserConfig() 获取浏览器配置信息
 2. getScreenCenter() 获取屏幕中心点

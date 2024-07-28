@@ -1,14 +1,14 @@
-##synopsis 简介
+## synopsis 简介
 
 这是地图的实体部分，其中引用了各种各样的地图相关组件，可以视作一个独立的“根组件”，他需要传入一个serverKey以打开一个地图。
 
-##props 插槽
+## props 插槽
 
 |传入参数	|参数类型	|参数示例|
 |---|---|---|
 |serverKey		|string			|k88|
 
-##flow 工作流程
+## flow 工作流程
 
 1.获取本地服务器配置(LocalStorage).
 

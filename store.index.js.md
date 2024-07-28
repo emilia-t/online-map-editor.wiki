@@ -1,12 +1,12 @@
-##简介
+## 简介
 
 VueX的入口文件
 
 该脚本存放了大部分的配置、数据、以及 Class
 
-##classList
+## classList
 
-####realisticTile
+#### realisticTile
 
 真实地图底图类，这是用于显示底图、以及坐标转换的关键类，其接受两个参数用于构建底图：
 
