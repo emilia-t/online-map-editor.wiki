@@ -4,7 +4,7 @@
 <li>
 <p>目录结构与组件解析</p>
 <ul>
-<li><p><a href="https://github.com/emilia-t/online-map-editor/wiki/overall_structure.md">总体结构</a></p>
+<li><p><a href="https://github.com/emilia-t/online-map-editor/wiki/overall_structure">总体结构</a></p>
 <li><p>store</p>
 <ul>
 <li><p>index.js</p></li>
